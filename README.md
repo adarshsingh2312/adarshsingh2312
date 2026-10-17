@@ -49,7 +49,6 @@ Conversational travel assistant where the LLM decides on its own when to call to
  
 - **LinkedIn:** [ADARSH SINGH](https://www.linkedin.com/in/adarsh-s-3086a7316/)
 - **Email:** adarshsinghraj01.com
-- **Resume:** [Download](Adarsh_resume.pdf)
 ---
  
 ⭐ If you like any of my projects, a star on the repo means a lot!
