@@ -33,7 +33,7 @@ AI competitive programming mentor that studies your Codeforces history, finds yo
 - **RAG memory:** pgvector (cosine similarity) auto-ingests problems with 2+ failed attempts and recalls past mistakes with source citations
 - **Spoiler-free guardrail:** Deterministic regex check blocks code in LLM output, with an invariant-safe fallback
 - **Auth and extras:** Google OAuth2 + JWT, Recharts analytics dashboard, scheduled 7 AM email digest of daily picks
-- [Source Code](https://github.com/adarshsingh2312/AlgoMentor)
+- [Live Demo](https://algo-mentor-navy.vercel.app/) · [Source Code](https://github.com/adarshsingh2312/AlgoMentor)
 
 ### 🛒 [eMart](https://github.com/adarshsingh2312/e-commerce-project)
 Full-stack fashion e-commerce platform with a React frontend and a Spring Boot REST API, plus an admin portal.
